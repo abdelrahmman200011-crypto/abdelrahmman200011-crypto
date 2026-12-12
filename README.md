@@ -1,8 +1,8 @@
 # Hi 👋, I'm Abdulrahman Tamer
 
-🎓 Computer Technology student · Software Solutions Developer from Egypt 🇪🇬
-🚀 Founder of **Nizem ER** — a shop-management system (POS, inventory, purchasing, reports) for shop owners
-🧑‍🏫 Building **Tyko Academy** — an app for teaching Python with live quizzes and auto-grading
+🎓 Computer Technology student · Software Solutions Developer from Egypt 🇪🇬  
+🚀 Founder of **Nizem ER** — a shop-management system (POS, inventory, purchasing, reports) for shop owners  
+🧑‍🏫 Building **Tyko Academy** — an app for teaching Python with live quizzes and auto-grading  
 🌱 Currently learning backend development, databases and Python
 
 ## 🛠 Tech I use
