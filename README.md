@@ -22,6 +22,10 @@
 | [🎓 python-coach](https://github.com/abdelrahmman200011-crypto/python-coach) | Tyko Academy — teach Python with live quizzes and in-browser auto-grading |
 | [🕋 fajr-system](https://github.com/abdelrahmman200011-crypto/fajr-system) | Dashboard for managing Umrah pilgrims and trips |
 | [🐍 python-exercises](https://github.com/abdelrahmman200011-crypto/python-exercises) | Python practice: strings, lists, conditions and loops |
+| [🏧 empire-atm](https://github.com/abdelrahmman200011-crypto/empire-atm) | ATM simulator with an Arabic/English web interface (team project) |
+| [🍕 empire-restaurant](https://github.com/abdelrahmman200011-crypto/empire-restaurant) | Restaurant management: menu, orders, billing and sales stats (team project) |
+| [🎓 empire-student-system](https://github.com/abdelrahmman200011-crypto/empire-student-system) | Student management: students, courses, registration and grades (team project) |
+| [📚 library-management-system](https://github.com/abdelrahmman200011-crypto/library-management-system) | Library management with Flask + SQLite (team project) |
 
 ## 📫 Contact
 Instagram: [@bdlrahmntmr12](https://instagram.com/bdlrahmntmr12)
