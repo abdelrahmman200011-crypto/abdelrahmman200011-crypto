@@ -38,11 +38,14 @@ I believe software starts with **understanding the real problem**, analyzing the
 ## 💼 Services
 Custom software development · Business automation · Web development · AI tools guidance · Business problem analysis
 
+## 🗓 What I am working on
+Day-by-day progress is in my [work log](WORKLOG.md).
+
 ## 🚀 Real-World Projects
 | Project | Description |
 |---------|-------------|
-| [🛒 Nizem ER — Retail POS](https://github.com/abdelrahmman200011-crypto/nizem-er-demo) | Point of sale & inventory system (desktop + mobile) built for a real shop — ~60k lines of TypeScript, 765 automated checks. *Public demo edition.* |
-| 🚌 Nizem ER — Fleet ERP | Platform for tourism, Hajj & Umrah transport: bookings, dispatch, drivers, e-invoicing and live GPS tracking. *(not published — available on request)* |
+| [🛒 Nizo Cash — Retail POS](https://github.com/abdelrahmman200011-crypto/nizem-er-demo) | Point of sale & inventory system (desktop + mobile) built for a real shop — ~60k lines of TypeScript, 765 automated checks. *Code is private; public demo edition available.* |
+| 🚌 Nizo Fleet — Transport ERP | Platform for tourism, Hajj & Umrah transport: bookings, dispatch, drivers, e-invoicing and live GPS tracking. *Code is private.* |
 | [🎓 Tyko Academy — Python Coach](https://github.com/abdelrahmman200011-crypto/python-coach) | Teach Python with live quizzes and in-browser auto-grading (React + Firebase + Pyodide) |
 | [🕋 Fajr Al-Nusk](https://github.com/abdelrahmman200011-crypto/fajr-system) | Dashboard for managing Umrah pilgrims and trips |
 
