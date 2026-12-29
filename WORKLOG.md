@@ -9,6 +9,13 @@ Times are the first and last commit of the day (Cairo time), taken from each pro
 - Packaged the server for cloud hosting, with a single deployment script
 - Built a separate online demo copy, kept apart from real data
 
+**Nizo Cash**
+- Built version 2.0.11 and ran the full test suite: 1001 automated checks passed
+- Tested updating a shop from the previous version with its data kept
+
+**Nizem ER**
+- Published the [company page](https://github.com/abdelrahmman200011-crypto/nizem-er) in English and Arabic
+
 ## 2026-12-28
 **Nizo Fleet** · commits between 07:12 and 19:52
 - Renamed the product to Nizo Fleet and updated its branding
