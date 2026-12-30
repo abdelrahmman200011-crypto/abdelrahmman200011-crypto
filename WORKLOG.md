@@ -4,6 +4,12 @@ What I am building, day by day. Commercial projects are described here, but thei
 Times are the first and last commit of the day (Cairo time), taken from each project's git history.
 
 ## 2026-12-30
+**SQL Goblin Market**
+- Built an Arabic boss-battle game that teaches SQL from zero: 63 query challenges against 12 bosses
+- Real SQLite runs in the browser, with live results while typing, errors explained in Arabic and a reference of 102 entries
+- Played the whole game automatically from start to end, and checked desktop, tablet and phone sizes
+- Released it: [play it here](https://abdelrahmman200011-crypto.github.io/sql-goblin-market/)
+
 **Python Sunken City**
 - Built an Arabic story game that teaches Python: 45 coding puzzles in 9 districts, from basics to OOP and algorithms
 - Real Python runs in the browser, with a step-by-step debugger and a reference of 184 runnable examples

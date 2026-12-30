@@ -49,6 +49,7 @@ Day-by-day progress is in my [work log](WORKLOG.md).
 | 🛍 Trendy Store — Online Store | Arabic storefront and admin panel with cash on delivery, shipping by governorate, marketer commissions and instant order alerts (Next.js + PostgreSQL). Live. *Code is private.* |
 | [🎓 Tyko Academy — Python Coach](https://github.com/abdelrahmman200011-crypto/python-coach) | Teach Python with live quizzes and in-browser auto-grading (React + Firebase + Pyodide) |
 | [🐬 Python Sunken City](https://github.com/abdelrahmman200011-crypto/python-sunken-city) | Arabic story game that teaches Python and problem solving: 45 coding puzzles, step-by-step debugger and a runnable reference (JavaScript + Pyodide). [Play now](https://abdelrahmman200011-crypto.github.io/python-sunken-city/) |
+| [🏮 SQL Goblin Market](https://github.com/abdelrahmman200011-crypto/sql-goblin-market) | Arabic boss-battle game that teaches SQL from zero: 63 query challenges against 12 bosses, live results and a searchable reference (JavaScript + SQLite in the browser). [Play now](https://abdelrahmman200011-crypto.github.io/sql-goblin-market/) |
 | [🕋 Fajr Al-Nusk](https://github.com/abdelrahmman200011-crypto/fajr-system) | Dashboard for managing Umrah pilgrims and trips |
 
 ## 🏫 Educational Projects — Empire Team
