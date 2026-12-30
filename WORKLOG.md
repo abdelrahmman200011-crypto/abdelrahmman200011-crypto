@@ -3,7 +3,23 @@
 What I am building, day by day. Commercial projects are described here, but their code is private.
 Times are the first and last commit of the day (Cairo time), taken from each project's git history.
 
+## 2026-12-30
+**Python Sunken City**
+- Built an Arabic story game that teaches Python: 45 coding puzzles in 9 districts, from basics to OOP and algorithms
+- Real Python runs in the browser, with a step-by-step debugger and a reference of 184 runnable examples
+- Checked every model solution and reference example automatically, on desktop and phone sizes
+- Released it: [play it here](https://abdelrahmman200011-crypto.github.io/python-sunken-city/)
+
+## 2026-12-30
+**Trendy Store** · commits between 03:11 and 07:11
+- Made the store open faster and stay available on free hosting
+- Ran a full security review of the store and its database, with new automated tests
+- Updated the libraries: the dependency audit now reports zero known vulnerabilities
+
 ## 2026-12-29
+**Trendy Store** · commits between 00:16 and 18:13
+- Put the online store live, with a cloud database and Google sign-in
+
 **Nizo Fleet** · commits between 11:43 and 13:29
 - Built version 0.1.1 with a Windows installer
 - Packaged the server for cloud hosting, with a single deployment script
@@ -17,6 +33,10 @@ Times are the first and last commit of the day (Cairo time), taken from each pro
 - Published the [company page](https://github.com/abdelrahmman200011-crypto/nizem-er) in English and Arabic
 
 ## 2026-12-28
+**Trendy Store** · commits between 22:26 and 23:00
+- Built an Arabic online store: product pages, cart, cash on delivery and shipping by governorate
+- Added an admin panel, marketer accounts with commissions, and new-order alerts by Telegram and browser
+
 **Nizo Fleet** · commits between 07:12 and 19:52
 - Renamed the product to Nizo Fleet and updated its branding
 - Fixed the order of booking dates and a hidden chart label

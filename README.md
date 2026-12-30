@@ -46,7 +46,9 @@ Day-by-day progress is in my [work log](WORKLOG.md).
 |---------|-------------|
 | [🛒 Nizo Cash — Retail POS](https://github.com/abdelrahmman200011-crypto/nizem-er-demo) | Point of sale & inventory system (desktop + mobile) built for a real shop — ~60k lines of TypeScript, 765 automated checks. *Code is private; public demo edition available.* |
 | 🚌 Nizo Fleet — Transport ERP | Platform for tourism, Hajj & Umrah transport: bookings, dispatch, drivers, e-invoicing and live GPS tracking. *Code is private.* |
+| 🛍 Trendy Store — Online Store | Arabic storefront and admin panel with cash on delivery, shipping by governorate, marketer commissions and instant order alerts (Next.js + PostgreSQL). Live. *Code is private.* |
 | [🎓 Tyko Academy — Python Coach](https://github.com/abdelrahmman200011-crypto/python-coach) | Teach Python with live quizzes and in-browser auto-grading (React + Firebase + Pyodide) |
+| [🐬 Python Sunken City](https://github.com/abdelrahmman200011-crypto/python-sunken-city) | Arabic story game that teaches Python and problem solving: 45 coding puzzles, step-by-step debugger and a runnable reference (JavaScript + Pyodide). [Play now](https://abdelrahmman200011-crypto.github.io/python-sunken-city/) |
 | [🕋 Fajr Al-Nusk](https://github.com/abdelrahmman200011-crypto/fajr-system) | Dashboard for managing Umrah pilgrims and trips |
 
 ## 🏫 Educational Projects — Empire Team
