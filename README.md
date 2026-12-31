@@ -20,20 +20,19 @@ I believe software starts with **understanding the real problem**, analyzing the
 - 📍 Egypt 🇪🇬
 
 ## 🛠 Skills
-**Languages & Backend:** Python · TypeScript · JavaScript · Node.js · Express · Flask · REST APIs  
-**Frontend:** React · Vite · Tailwind CSS · HTML5 · CSS3  
-**Data:** SQLite · Prisma · Firebase / Firestore · JSON  
-**Other:** Object-Oriented Programming · Electron (desktop apps) · PWA · Git & GitHub · AI tools
+**What I work with on my own:** Python · Object-Oriented Programming · SQL · Firebase · Git & GitHub · AI tools
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?logo=flask&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
+
+## 🤖 Built with AI assistance
+I use these in my projects with the help of AI tools:
+
+**Backend:** TypeScript · JavaScript · Node.js · Express · Flask · REST APIs  
+**Frontend:** React · Vite · Tailwind CSS · HTML5 · CSS3  
+**Data & apps:** SQLite · Prisma · JSON · Electron · PWA
 
 ## 💼 Services
 Custom software development · Business automation · Web development · AI tools guidance · Business problem analysis
